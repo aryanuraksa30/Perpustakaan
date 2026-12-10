@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Peminjaman Buku Perpustakaan</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">📚</div>
+            <div>
+                <h2>Sistem Peminjaman Buku</h2>
+                <small>Perpustakaan Digital</small>
+            </div>
+        </div>
+
+        <p class="menu-label">MENU UTAMA</p>
+
+        <nav>
+            <a href="#dashboard" class="active"><span>⌂</span> Dashboard</a>
+            <a href="#buku"><span>▤</span> Data Buku</a>
+            <a href="#anggota"><span>♙</span> Data Anggota</a>
+            <a href="#peminjaman"><span>⇄</span> Peminjaman</a>
+            <a href="#pengembalian"><span>↩</span> Pengembalian</a>
+            <a href="#queue"><span>☷</span> Antrean (Queue)</a>
+            <a href="#stack"><span>▥</span> Riwayat (Stack)</a>
+            <a href="#laporan"><span>▧</span> Laporan</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="profile">
+                <div class="avatar">AD</div>
+                <div>
+                    <strong>Admin Perpustakaan</strong>
+                    <small>Administrator</small>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main">
+        <header class="topbar">
+            <div class="breadcrumb">
+                Perpustakaan / <b>Dashboard</b>
+            </div>
+            <div class="top-actions">
+                <button>♧</button>
+                <button>🔔</button>
+                <span id="tanggal"></span>
+            </div>
+        </header>
+
+        <div id="flash"></div>
+        <div id="konten"></div>
+
+        <footer>
+            <p>© 2026 Xian Library · Sistem Manajemen Perpustakaan</p>
+            <span>"Buku adalah jendela dunia."</span>
+        </footer>
+    </main>
+
+    <div id="dialogs"></div>
+
+    <script src="js/config.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/struktur-data.js"></script>
+    <script src="js/database.js"></script>
+    <script src="js/services/peminjaman.js"></script>
+    <script src="js/actions/buku.js"></script>
+    <script src="js/actions/anggota.js"></script>
+    <script src="js/actions/peminjaman.js"></script>
+    <script src="js/actions/riwayat.js"></script>
+    <script src="js/views/ringkasan.js"></script>
+    <script src="js/views/katalog.js"></script>
+    <script src="js/views/transaksi.js"></script>
+    <script src="js/views/struktur.js"></script>
+    <script src="js/views/laporan.js"></script>
+    <script src="js/views/dialog.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
